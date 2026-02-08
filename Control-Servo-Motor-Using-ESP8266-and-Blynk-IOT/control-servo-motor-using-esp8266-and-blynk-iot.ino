@@ -14,8 +14,8 @@
 Servo servo1, servo2;
 
 char auth[] = BLYNK_AUTH_TOKEN;
-char ssid[] = "WiFi Username";
-char pass[] = "WiFi Password";
+char ssid[] = "wesbrook";
+char pass[] = "wesbrook36100";
 
 BLYNK_WRITE(V0)
 {
